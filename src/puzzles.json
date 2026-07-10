@@ -1,55 +1,19 @@
 [
   {
-    "id": 1777760158479,
-    "name": "第101問",
+    "id": 1783686290368,
+    "name": "ドリル002",
     "board": {
-      "3,1": {
+      "3,0": {
         "type": "K",
         "enemy": true
       },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "3,3": {
+      "3,2": {
         "type": "P",
-        "enemy": true
-      },
-      "5,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "S",
         "enemy": false
-      },
-      "2,3": {
-        "type": "B",
-        "enemy": false
-      },
-      "2,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
       }
     },
     "hand": [
-      "B"
+      "G"
     ],
     "solution": {
       "from": null,
@@ -58,821 +22,257 @@
     }
   },
   {
-    "id": 1777760158480,
-    "name": "第102問",
+    "id": 1783686290369,
+    "name": "ドリル003",
     "board": {
-      "2,0": {
-        "type": "G",
+      "4,1": {
+        "type": "P",
         "enemy": true
       },
-      "3,0": {
-        "type": "S",
+      "5,1": {
+        "type": "P",
         "enemy": true
       },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,1": {
+      "5,2": {
         "type": "K",
+        "enemy": true
+      },
+      "5,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290370,
+    "name": "ドリル004",
+    "board": {
+      "4,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "P",
+        "enemy": false
+      },
+      "5,2": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290371,
+    "name": "ドリル006",
+    "board": {
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "P",
+        "enemy": false
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290372,
+    "name": "ドリル007",
+    "board": {
+      "3,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,0": {
+        "type": "P",
         "enemy": true
       },
       "2,2": {
         "type": "P",
-        "enemy": true
+        "enemy": false
       },
-      "3,2": {
-        "type": "N",
+      "4,2": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290373,
+    "name": "ドリル008",
+    "board": {
+      "5,1": {
+        "type": "P",
         "enemy": true
       },
       "5,2": {
-        "type": "P",
+        "type": "K",
         "enemy": true
       },
-      "0,3": {
-        "type": "B",
+      "4,3": {
+        "type": "P",
         "enemy": false
       },
-      "1,3": {
+      "5,4": {
         "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290374,
+    "name": "ドリル010",
+    "board": {
+      "3,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,1": {
+        "type": "R",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290375,
+    "name": "ドリル011",
+    "board": {
+      "4,0": {
+        "type": "K",
         "enemy": true
       },
       "3,3": {
+        "type": "N",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290376,
+    "name": "ドリル012",
+    "board": {
+      "2,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "2,2": {
+        "type": "G",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290377,
+    "name": "ドリル014",
+    "board": {
+      "5,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "3,2": {
+        "type": "S",
+        "enemy": false
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290378,
+    "name": "ドリル015",
+    "board": {
+      "3,1": {
+        "type": "S",
+        "enemy": false
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
         "type": "P",
         "enemy": true
       },
       "4,4": {
-        "type": "L",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "S"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158481,
-    "name": "第103問",
-    "board": {
-      "3,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "PB",
-        "enemy": false
-      },
-      "1,2": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "5,3": {
         "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158482,
-    "name": "第104問",
-    "board": {
-      "3,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "PB",
-        "enemy": false
-      },
-      "1,3": {
-        "type": "PB",
-        "enemy": false
-      },
-      "5,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "G",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "N"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158483,
-    "name": "第105問",
-    "board": {
-      "0,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "3,0": {
-        "type": "PB",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "N",
-        "enemy": false
-      },
-      "1,4": {
-        "type": "L",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158484,
-    "name": "第106問",
-    "board": {
-      "0,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "B",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "S",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "G"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158485,
-    "name": "第107問",
-    "board": {
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,3": {
-        "type": "PB",
-        "enemy": false
-      },
-      "4,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158486,
-    "name": "第108問",
-    "board": {
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "B",
-        "enemy": false
-      },
-      "2,3": {
-        "type": "PR",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "S"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158487,
-    "name": "第109問",
-    "board": {
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "R",
-        "enemy": false
-      },
-      "4,2": {
-        "type": "B",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "PB",
-        "enemy": false
-      },
-      "4,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158488,
-    "name": "第110問",
-    "board": {
-      "0,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "3,1": {
-        "type": "PB",
-        "enemy": false
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158489,
-    "name": "第111問",
-    "board": {
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": false
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": false
-      },
-      "4,2": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158490,
-    "name": "第112問",
-    "board": {
-      "2,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "3,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "PB",
-        "enemy": false
-      },
-      "0,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158491,
-    "name": "第113問",
-    "board": {
-      "1,0": {
-        "type": "PR",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "PR",
-        "enemy": false
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158492,
-    "name": "第114問",
-    "board": {
-      "2,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,0": {
-        "type": "S",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "S",
-        "enemy": false
-      },
-      "5,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "PB",
-        "enemy": false
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "B"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158493,
-    "name": "第115問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "R"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158494,
-    "name": "第116問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "B"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158495,
-    "name": "第117問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "PB",
         "enemy": false
       }
     },
@@ -886,59 +286,131 @@
     }
   },
   {
-    "id": 1777760158496,
-    "name": "第118問",
+    "id": 1783686290379,
+    "name": "ドリル016",
     "board": {
-      "0,0": {
-        "type": "L",
+      "4,0": {
+        "type": "S",
+        "enemy": false
+      },
+      "4,2": {
+        "type": "P",
         "enemy": true
       },
-      "1,0": {
-        "type": "N",
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "P",
+        "enemy": false
+      },
+      "5,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290380,
+    "name": "ドリル018",
+    "board": {
+      "2,0": {
+        "type": "R",
         "enemy": true
       },
       "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,1": {
         "type": "K",
         "enemy": true
       },
       "4,1": {
+        "type": "R",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290381,
+    "name": "ドリル019",
+    "board": {
+      "5,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "R",
+        "enemy": false
+      },
+      "5,3": {
+        "type": "R",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290382,
+    "name": "ドリル020",
+    "board": {
+      "5,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "R",
+        "enemy": false
+      },
+      "4,3": {
+        "type": "R",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "G"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290383,
+    "name": "ドリル122",
+    "board": {
+      "2,0": {
         "type": "G",
         "enemy": true
       },
-      "1,2": {
-        "type": "P",
+      "3,0": {
+        "type": "K",
         "enemy": true
       },
       "3,2": {
         "type": "G",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,3": {
-        "type": "B",
         "enemy": false
       }
     },
@@ -952,56 +424,24 @@
     }
   },
   {
-    "id": 1777760158497,
-    "name": "第119問",
+    "id": 1783686290384,
+    "name": "ドリル123",
     "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,1": {
+      "3,0": {
         "type": "K",
         "enemy": true
       },
-      "3,1": {
+      "4,0": {
         "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
         "enemy": true
       },
       "3,2": {
         "type": "G",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "4,3": {
-        "type": "PB",
         "enemy": false
       }
     },
     "hand": [
-      "N"
+      "S"
     ],
     "solution": {
       "from": null,
@@ -1010,38 +450,90 @@
     }
   },
   {
-    "id": 1777760158498,
-    "name": "第120問",
+    "id": 1783686290385,
+    "name": "ドリル124",
+    "board": {
+      "1,0": {
+        "type": "PP",
+        "enemy": false
+      },
+      "3,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "2,1": {
+        "type": "G",
+        "enemy": true
+      },
+      "3,2": {
+        "type": "G",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290386,
+    "name": "ドリル126",
     "board": {
       "0,0": {
         "type": "L",
         "enemy": true
       },
-      "1,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "7,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,1": {
+      "0,1": {
         "type": "K",
         "enemy": true
       },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
       "0,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "1,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "2,2": {
+        "type": "N",
+        "enemy": true
+      },
+      "2,1": {
+        "type": "G",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290387,
+    "name": "ドリル127",
+    "board": {
+      "0,0": {
+        "type": "L",
+        "enemy": true
+      },
+      "2,0": {
+        "type": "G",
+        "enemy": false
+      },
+      "0,1": {
+        "type": "K",
+        "enemy": true
+      },
+      "1,1": {
         "type": "S",
         "enemy": true
       },
@@ -1049,85 +541,89 @@
         "type": "P",
         "enemy": true
       },
+      "2,2": {
+        "type": "N",
+        "enemy": true
+      },
       "0,3": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290388,
+    "name": "ドリル128",
+    "board": {
+      "0,0": {
+        "type": "L",
+        "enemy": true
+      },
+      "4,0": {
+        "type": "R",
+        "enemy": true
+      },
+      "0,1": {
+        "type": "K",
+        "enemy": true
+      },
+      "2,1": {
+        "type": "G",
+        "enemy": false
+      },
+      "1,2": {
         "type": "P",
         "enemy": true
       },
-      "2,3": {
+      "2,2": {
+        "type": "N",
+        "enemy": false
+      },
+      "0,3": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290389,
+    "name": "ドリル130",
+    "board": {
+      "3,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,0": {
+        "type": "N",
+        "enemy": true
+      },
+      "3,1": {
         "type": "P",
         "enemy": true
       },
       "3,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "4,0": {
-        "type": "R",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158500,
-    "name": "第122問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
         "type": "N",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": false
-      },
-      "2,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "3,4": {
-        "type": "B",
-        "enemy": false
-      },
-      "2,4": {
-        "type": "L",
         "enemy": false
       }
     },
     "hand": [
-      "N"
+      "S"
     ],
     "solution": {
       "from": null,
@@ -1136,43 +632,205 @@
     }
   },
   {
-    "id": 1777760158501,
-    "name": "第123問",
+    "id": 1783686290390,
+    "name": "ドリル131",
     "board": {
-      "3,0": {
-        "type": "G",
+      "4,0": {
+        "type": "N",
         "enemy": true
       },
-      "0,1": {
-        "type": "PR",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
+      "5,1": {
+        "type": "L",
         "enemy": true
       },
-      "2,1": {
+      "4,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
         "type": "K",
         "enemy": true
       },
-      "4,1": {
-        "type": "G",
+      "3,3": {
+        "type": "N",
+        "enemy": false
+      },
+      "5,3": {
+        "type": "P",
         "enemy": true
       },
-      "1,2": {
+      "4,4": {
         "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290391,
+    "name": "ドリル132",
+    "board": {
+      "3,0": {
+        "type": "S",
+        "enemy": true
+      },
+      "4,0": {
+        "type": "N",
+        "enemy": true
+      },
+      "5,1": {
+        "type": "L",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,3": {
+        "type": "N",
+        "enemy": false
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290392,
+    "name": "ドリル134",
+    "board": {
+      "5,1": {
+        "type": "L",
         "enemy": true
       },
       "3,2": {
-        "type": "P",
+        "type": "PB",
         "enemy": false
       },
-      "0,3": {
+      "4,2": {
         "type": "P",
         "enemy": true
       },
-      "2,3": {
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290393,
+    "name": "ドリル135",
+    "board": {
+      "3,0": {
         "type": "S",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "PB",
+        "enemy": false
+      },
+      "5,1": {
+        "type": "L",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290394,
+    "name": "ドリル136",
+    "board": {
+      "3,1": {
+        "type": "PB",
+        "enemy": false
+      },
+      "5,1": {
+        "type": "L",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "S",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "S"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290395,
+    "name": "ドリル226",
+    "board": {
+      "4,0": {
+        "type": "N",
+        "enemy": true
+      },
+      "5,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "PR",
         "enemy": false
       }
     },
@@ -1186,452 +844,58 @@
     }
   },
   {
-    "id": 1777760158502,
-    "name": "第124問",
+    "id": 1783686290396,
+    "name": "ドリル227",
     "board": {
-      "3,0": {
-        "type": "G",
+      "2,1": {
+        "type": "B",
         "enemy": true
       },
-      "0,1": {
+      "4,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,3": {
+        "type": "PR",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "L"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290397,
+    "name": "ドリル228",
+    "board": {
+      "3,1": {
         "type": "PR",
         "enemy": false
       },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,1": {
+      "5,2": {
         "type": "K",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": false
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": false
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158503,
-    "name": "第125問",
-    "board": {
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "B",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "L",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158504,
-    "name": "第126問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,4": {
-        "type": "B",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "R"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158505,
-    "name": "第127問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "PB",
-        "enemy": false
-      },
-      "0,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "N",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "B",
-        "enemy": false
-      },
-      "4,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158506,
-    "name": "第128問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "N",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,4": {
-        "type": "N",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "B"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158507,
-    "name": "第129問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,2": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "L",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
         "enemy": true
       },
       "4,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "B",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158508,
-    "name": "第130問",
-    "board": {
-      "0,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "1,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
         "type": "S",
         "enemy": true
       },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "N",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158509,
-    "name": "第131問",
-    "board": {
-      "1,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
+      "4,5": {
         "type": "N",
         "enemy": false
       }
     },
     "hand": [
-      "B"
+      "L"
     ],
     "solution": {
       "from": null,
@@ -1640,184 +904,54 @@
     }
   },
   {
-    "id": 1777760158510,
-    "name": "第132問",
+    "id": 1783686290398,
+    "name": "ドリル074",
     "board": {
-      "0,0": {
-        "type": "PL",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "R",
+      "4,0": {
+        "type": "S",
         "enemy": false
       },
-      "2,1": {
-        "type": "G",
+      "4,2": {
+        "type": "P",
         "enemy": true
       },
-      "0,2": {
-        "type": "N",
-        "enemy": true
-      },
-      "2,2": {
+      "5,2": {
         "type": "K",
         "enemy": true
       },
-      "3,2": {
-        "type": "S",
+      "4,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290399,
+    "name": "ドリル075",
+    "board": {
+      "5,1": {
+        "type": "K",
         "enemy": true
       },
       "4,2": {
-        "type": "S",
-        "enemy": false
-      },
-      "0,3": {
         "type": "P",
         "enemy": true
       },
       "2,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "N"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158511,
-    "name": "第133問",
-    "board": {
-      "1,0": {
-        "type": "PR",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "N",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "S"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158512,
-    "name": "第134問",
-    "board": {
-      "1,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,2": {
         "type": "B",
         "enemy": false
-      },
-      "2,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158513,
-    "name": "第135問",
-    "board": {
-      "1,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
       }
     },
     "hand": [
-      "G"
+      "R"
     ],
     "solution": {
       "from": null,
@@ -1826,18 +960,40 @@
     }
   },
   {
-    "id": 1777760158514,
-    "name": "第136問",
+    "id": 1783686290400,
+    "name": "ドリル076",
     "board": {
-      "0,0": {
-        "type": "L",
+      "4,2": {
+        "type": "P",
         "enemy": true
       },
-      "2,0": {
-        "type": "S",
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "N",
         "enemy": false
       },
-      "3,0": {
+      "4,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290401,
+    "name": "ドリル078",
+    "board": {
+      "5,0": {
         "type": "R",
         "enemy": false
       },
@@ -1845,61 +1001,15 @@
         "type": "G",
         "enemy": true
       },
-      "2,2": {
+      "4,1": {
         "type": "K",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "P",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "S"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158515,
-    "name": "第137問",
-    "board": {
-      "0,0": {
-        "type": "PP",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
         "enemy": true
       },
       "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
         "type": "P",
         "enemy": true
       },
-      "1,3": {
-        "type": "S",
-        "enemy": false
-      },
-      "2,3": {
+      "4,2": {
         "type": "P",
         "enemy": true
       }
@@ -1914,614 +1024,650 @@
     }
   },
   {
-    "id": 1777760158516,
-    "name": "第138問",
+    "id": 1783686290402,
+    "name": "ドリル079",
     "board": {
-      "0,0": {
-        "type": "PP",
-        "enemy": false
-      },
-      "1,0": {
-        "type": "B",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "N",
-        "enemy": false
-      },
-      "2,4": {
-        "type": "B",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158517,
-    "name": "第139問",
-    "board": {
-      "0,1": {
-        "type": "L",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "B",
-        "enemy": false
-      },
-      "1,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,4": {
-        "type": "PR",
-        "enemy": false
-      },
-      "1,4": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158518,
-    "name": "第140問",
-    "board": {
-      "0,1": {
-        "type": "PR",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,4": {
-        "type": "P",
-        "enemy": true
-      },
-      "0,5": {
-        "type": "P",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "B"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158519,
-    "name": "第141問",
-    "board": {
-      "0,0": {
-        "type": "B",
-        "enemy": false
-      },
-      "1,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "L",
-        "enemy": true
-      },
-      "0,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "G",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158520,
-    "name": "第142問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "3,0": {
-        "type": "PR",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "S",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "R"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158521,
-    "name": "第143問",
-    "board": {
-      "0,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "2,0": {
-        "type": "S",
-        "enemy": false
-      },
-      "3,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "P",
-        "enemy": false
-      }
-    },
-    "hand": [
-      "S"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158522,
-    "name": "第144問",
-    "board": {
-      "0,0": {
-        "type": "PP",
-        "enemy": false
-      },
-      "0,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "2,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "3,2": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": false
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,4": {
-        "type": "N",
-        "enemy": false
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158523,
-    "name": "第145問",
-    "board": {
-      "2,0": {
-        "type": "K",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "6,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "PR",
-        "enemy": false
-      },
-      "3,2": {
-        "type": "P",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158524,
-    "name": "第146問",
-    "board": {
-      "0,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "3,1": {
-        "type": "S",
-        "enemy": false
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "N",
-        "enemy": false
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "B"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158525,
-    "name": "第147問",
-    "board": {
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,0": {
-        "type": "K",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "PR",
-        "enemy": false
-      },
-      "0,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "1,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "5,2": {
-        "type": "P",
-        "enemy": true
-      }
-    },
-    "hand": [
-      "N"
-    ],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777760158527,
-    "name": "第149問",
-    "board": {
-      "2,0": {
-        "type": "K",
-        "enemy": true
-      },
-      "5,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "6,0": {
-        "type": "L",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "N",
-        "enemy": false
-      },
-      "5,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,3": {
-        "type": "B",
-        "enemy": true
-      },
-      "1,0": {
-        "type": "G",
-        "enemy": true
-      },
-      "1,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "2,3": {
-        "type": "P",
-        "enemy": true
-      },
-      "4,0": {
-        "type": "N",
-        "enemy": true
-      },
-      "4,1": {
-        "type": "PR",
-        "enemy": false
-      }
-    },
-    "hand": [],
-    "solution": {
-      "from": null,
-      "to": "0,0",
-      "pieceType": "P"
-    }
-  },
-  {
-    "id": 1777767293465,
-    "name": "第150問",
-    "board": {
-      "5,0": {
-        "type": "R",
-        "enemy": false
-      },
-      "2,1": {
-        "type": "K",
-        "enemy": true
-      },
-      "1,1": {
-        "type": "S",
-        "enemy": true
-      },
-      "0,1": {
-        "type": "G",
-        "enemy": true
-      },
-      "2,2": {
-        "type": "P",
-        "enemy": true
-      },
-      "3,2": {
+      "4,2": {
         "type": "P",
         "enemy": true
       },
       "5,3": {
-        "type": "B",
+        "type": "K",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "R",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290403,
+    "name": "ドリル080",
+    "board": {
+      "4,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,4": {
+        "type": "R",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290404,
+    "name": "ドリル082",
+    "board": {
+      "3,2": {
+        "type": "PB",
+        "enemy": false
+      },
+      "5,3": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "S",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290405,
+    "name": "ドリル083",
+    "board": {
+      "5,1": {
+        "type": "PB",
         "enemy": false
       },
       "4,3": {
         "type": "P",
         "enemy": true
       },
-      "4,1": {
-        "type": "G",
+      "5,3": {
+        "type": "K",
         "enemy": true
       },
-      "0,3": {
+      "4,4": {
+        "type": "S",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290406,
+    "name": "ドリル084",
+    "board": {
+      "5,1": {
+        "type": "PB",
+        "enemy": false
+      },
+      "4,3": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,4": {
         "type": "P",
         "enemy": true
       },
-      "1,2": {
+      "5,4": {
         "type": "P",
         "enemy": true
       }
     },
     "hand": [
-      "S"
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290407,
+    "name": "ドリル086",
+    "board": {
+      "3,1": {
+        "type": "S",
+        "enemy": false
+      },
+      "4,1": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290408,
+    "name": "ドリル087",
+    "board": {
+      "3,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "S",
+        "enemy": false
+      },
+      "4,4": {
+        "type": "N",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290409,
+    "name": "ドリル088",
+    "board": {
+      "3,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,1": {
+        "type": "S",
+        "enemy": false
+      },
+      "5,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "R"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290410,
+    "name": "ドリル210",
+    "board": {
+      "5,0": {
+        "type": "L",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "PR",
+        "enemy": false
+      },
+      "4,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,1": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290412,
+    "name": "ドリル212",
+    "board": {
+      "4,0": {
+        "type": "PR",
+        "enemy": false
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290413,
+    "name": "ドリル214",
+    "board": {
+      "3,1": {
+        "type": "PR",
+        "enemy": false
+      },
+      "4,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "B",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290414,
+    "name": "ドリル215",
+    "board": {
+      "5,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "3,2": {
+        "type": "PR",
+        "enemy": false
+      },
+      "4,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "S",
+        "enemy": true
+      },
+      "5,5": {
+        "type": "L",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290411,
+    "name": "ドリル211",
+    "board": {
+      "4,0": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,0": {
+        "type": "L",
+        "enemy": true
+      },
+      "3,1": {
+        "type": "P",
+        "enemy": false
+      },
+      "4,1": {
+        "type": "S",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "PR",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290415,
+    "name": "ドリル216",
+    "board": {
+      "3,1": {
+        "type": "PR",
+        "enemy": false
+      },
+      "5,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "S",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "2,5": {
+        "type": "B",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "N"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290419,
+    "name": "ドリル174",
+    "board": {
+      "3,2": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "2,4": {
+        "type": "PB",
+        "enemy": false
+      },
+      "4,4": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,5": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "B"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290420,
+    "name": "ドリル175",
+    "board": {
+      "2,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,1": {
+        "type": "PB",
+        "enemy": false
+      },
+      "3,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,4": {
+        "type": "P",
+        "enemy": true
+      },
+      "3,5": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "B"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290421,
+    "name": "ドリル176",
+    "board": {
+      "5,0": {
+        "type": "PB",
+        "enemy": false
+      },
+      "4,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "5,2": {
+        "type": "N",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "3,4": {
+        "type": "P",
+        "enemy": false
+      },
+      "5,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "B"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290416,
+    "name": "ドリル170",
+    "board": {
+      "4,1": {
+        "type": "P",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,3": {
+        "type": "R",
+        "enemy": false
+      },
+      "5,4": {
+        "type": "L",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "B"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290417,
+    "name": "ドリル171",
+    "board": {
+      "5,1": {
+        "type": "R",
+        "enemy": false
+      },
+      "3,2": {
+        "type": "N",
+        "enemy": true
+      },
+      "4,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "4,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "3,4": {
+        "type": "P",
+        "enemy": false
+      }
+    },
+    "hand": [
+      "B"
+    ],
+    "solution": {
+      "from": null,
+      "to": "0,0",
+      "pieceType": "P"
+    }
+  },
+  {
+    "id": 1783686290418,
+    "name": "ドリル172",
+    "board": {
+      "2,1": {
+        "type": "R",
+        "enemy": false
+      },
+      "3,2": {
+        "type": "K",
+        "enemy": true
+      },
+      "3,3": {
+        "type": "P",
+        "enemy": true
+      },
+      "5,3": {
+        "type": "G",
+        "enemy": false
+      },
+      "4,5": {
+        "type": "B",
+        "enemy": true
+      }
+    },
+    "hand": [
+      "B"
     ],
     "solution": {
       "from": null,
