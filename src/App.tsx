@@ -1,8 +1,10 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
 import confetti from "canvas-confetti";
-import { RefreshCcw, ArrowRight, Play, CheckCircle, ArrowLeft, Trash2 } from "lucide-react";
+import { RefreshCcw, ArrowRight, Play, CheckCircle, ArrowLeft, Trash2, ExternalLink, Edit2, Settings } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { GoogleGenAI, Type } from "@google/genai";
+
+const DEFAULT_CLEAR_URL = "https://ais-pre-e33pm4ybmbloliwg56zgz7-87151204104.asia-northeast1.run.app/complete?book=01";
 
 type PieceType = "K" | "R" | "B" | "G" | "S" | "N" | "L" | "P" | "PR" | "PB" | "PS" | "PN" | "PL" | "PP";
 
@@ -293,7 +295,6 @@ export default function App() {
   const [mistakeCount, setMistakeCount] = useState(0);
   const [puzzleResults, setPuzzleResults] = useState<Record<number, { solved: boolean; mistakes: number }>>({});
   const [showResultsModal, setShowResultsModal] = useState(false);
-  const [showClearScreen, setShowClearScreen] = useState(false);
   const [isRandomMode, setIsRandomMode] = useState(false);
   const [promotionPending, setPromotionPending] = useState<{
     from: string | null;
@@ -309,6 +310,39 @@ export default function App() {
   const [timeLeft, setTimeLeft] = useState<number>(300);
   const [timerActive, setTimerActive] = useState(false);
   const [showTimerEnd, setShowTimerEnd] = useState(false);
+
+  const [clearUrl, setClearUrl] = useState<string>(() => {
+    return localStorage.getItem("shogi_clear_url") || DEFAULT_CLEAR_URL;
+  });
+  const [isEditingClearUrl, setIsEditingClearUrl] = useState(false);
+  const [tempClearUrl, setTempClearUrl] = useState(clearUrl);
+
+  useEffect(() => {
+    fetch("/api/config")
+      .then((res) => res.json())
+      .then((data) => {
+        if (data && data.clearUrl) {
+          setClearUrl(data.clearUrl);
+          setTempClearUrl(data.clearUrl);
+          localStorage.setItem("shogi_clear_url", data.clearUrl);
+        }
+      })
+      .catch((err) => console.error("Failed to load config from server:", err));
+  }, []);
+
+  const handleSaveClearUrl = (newUrl: string) => {
+    const trimmed = newUrl.trim() || DEFAULT_CLEAR_URL;
+    setClearUrl(trimmed);
+    setTempClearUrl(trimmed);
+    localStorage.setItem("shogi_clear_url", trimmed);
+    fetch("/api/save-config", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ clearUrl: trimmed }),
+    }).catch((err) => console.error("Failed to save config to server:", err));
+  };
 
   useEffect(() => {
     let interval: ReturnType<typeof setInterval>;
@@ -656,12 +690,8 @@ export default function App() {
         setTimeout(() => {
           setErrorMsg("王手じゃないにゃ...");
           setTimeout(() => {
-            if (timerActive) {
-              nextPuzzle();
-            } else {
-              setBoard(currentPuzzle.board);
-              setHand(currentPuzzle.hand);
-            }
+            setBoard(currentPuzzle.board);
+            setHand(currentPuzzle.hand);
             setErrorMsg(null);
             setAnimating(false);
           }, 1000);
@@ -719,12 +749,8 @@ export default function App() {
             }
           }));
           setTimeout(() => {
-            if (timerActive) {
-              nextPuzzle();
-            } else {
-              setBoard(currentPuzzle.board);
-              setHand(currentPuzzle.hand);
-            }
+            setBoard(currentPuzzle.board);
+            setHand(currentPuzzle.hand);
             setErrorMsg(null);
             setAnimating(false);
           }, 1000);
@@ -837,36 +863,16 @@ export default function App() {
   };
 
   const nextPuzzle = () => {
-    const isSolved = (idx: number) => puzzleResults[idx]?.solved;
-    const allSolved = puzzles.every((_, idx) => isSolved(idx));
-
-    if (allSolved) {
-      setShowClearScreen(true);
-      setTimerActive(false);
-      confetti({ particleCount: 200, spread: 100, origin: { y: 0.3 } });
-      return;
-    }
-
     setSolved(false);
     setSelected(null);
-
     if (isRandomMode && puzzles.length > 1) {
-      const unsolvedIndices = puzzles.map((_, i) => i).filter(i => !isSolved(i) && i !== puzzleIdx);
-      if (unsolvedIndices.length > 0) {
-        const nextIdx = unsolvedIndices[Math.floor(Math.random() * unsolvedIndices.length)];
-        setPuzzleIdx(nextIdx);
-      } else {
-        // Current puzzle is the only unsolved one left
-        setPuzzleIdx(puzzleIdx);
-      }
+      let nextIdx;
+      do {
+        nextIdx = Math.floor(Math.random() * puzzles.length);
+      } while (nextIdx === puzzleIdx);
+      setPuzzleIdx(nextIdx);
     } else {
-      for (let i = 1; i <= puzzles.length; i++) {
-        const nextIdx = (puzzleIdx + i) % puzzles.length;
-        if (!isSolved(nextIdx)) {
-          setPuzzleIdx(nextIdx);
-          break;
-        }
-      }
+      setPuzzleIdx((p) => p + 1);
     }
   };
 
@@ -891,32 +897,19 @@ export default function App() {
                 ) : (
                   (Object.entries(puzzleResults) as [string, { solved: boolean; mistakes: number }][])
                     .filter(([_, result]) => result.mistakes > 0)
-                    .map(([idxStr, result]) => {
-                      const problemIndex = parseInt(idxStr);
-                      return (
-                      <div 
-                        key={idxStr} 
-                        onClick={() => {
-                          setPuzzleIdx(problemIndex);
-                          setShowResultsModal(false);
-                          setShowClearScreen(false); // Make sure clear screen is closed too, just in case
-                        }}
-                        className="flex justify-between items-center bg-[#FFEFEF] p-3 rounded-xl border-2 border-[#FFADAD] cursor-pointer hover:bg-[#FFD6D6] transition-colors"
-                      >
-                        <div className="font-bold text-[#634C32]">第{problemIndex + 1}問</div>
-                        <div className="flex gap-4 font-bold text-sm items-center">
-                          <div className={`${result.solved ? 'text-[#4A7A4A]' : 'text-[#634C32]/50'}`}>
-                            {result.solved ? '正解！' : '未クリア'}
-                          </div>
-                          <div className="text-[#FF5A5A]">
-                            ミス: {result.mistakes}回
-                          </div>
-                          <div className="text-[#FFADAD]">
-                            <ArrowRight size={16} />
-                          </div>
+                    .map(([idxStr, result]) => (
+                    <div key={idxStr} className="flex justify-between items-center bg-[#FFEFEF] p-3 rounded-xl border-2 border-[#FFADAD]">
+                      <div className="font-bold text-[#634C32]">第{parseInt(idxStr) + 1}問</div>
+                      <div className="flex gap-4 font-bold text-sm">
+                        <div className={`${result.solved ? 'text-[#4A7A4A]' : 'text-[#634C32]/50'}`}>
+                          {result.solved ? '正解！' : '未クリア'}
+                        </div>
+                        <div className="text-[#FF5A5A]">
+                          ミス: {result.mistakes}回
                         </div>
                       </div>
-                    )})
+                    </div>
+                  ))
                 )}
               </div>
             </div>
@@ -1084,68 +1077,93 @@ export default function App() {
               </button>
             </div>
           </motion.div>
-        ) : showClearScreen ? (
+        ) : puzzleIdx >= puzzles.length ? (
           <motion.div
             key="end"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="w-full max-w-sm bg-[#FFFFFF] rounded-[40px] border-[8px] border-[#F8D38D] shadow-[0_15px_0_#EBC274] flex flex-col items-center p-[30px] relative text-center space-y-6"
+            className="w-full max-w-md bg-[#FFFFFF] rounded-[40px] border-[8px] border-[#F8D38D] shadow-[0_15px_0_#EBC274] flex flex-col items-center p-[30px] relative text-center space-y-5"
           >
-            <div className="text-6xl mb-2 animate-bounce">🎊</div>
-            <h1 className="text-3xl font-black text-[#FF5A5A] drop-shadow-sm">全問正解！</h1>
-            <p className="text-[#634C32] font-medium text-lg">
-              すべての問題をクリアしたにゃ！
-              <br />
-              おめでとうにゃ！天才かも！
+            <div className="text-6xl mb-1 animate-bounce">🎌</div>
+            <h1 className="text-3xl font-black text-[#634C32]">全問クリア！</h1>
+            <p className="text-[#634C32] font-medium">
+              おめでとうにゃ！すごい！
             </p>
-            {mistakeCount === 0 && (
-              <motion.div 
-                initial={{ scale: 0 }}
-                animate={{ scale: 1 }}
-                transition={{ type: "spring", bounce: 0.5, delay: 0.2 }}
-                className="text-[#FF5A5A] font-bold text-xl bg-[#FFEFEF] border-4 border-[#FFADAD] px-6 py-3 rounded-2xl"
-              >
-                🌟 ノーミス達成！ 🌟
-              </motion.div>
-            )}
-            <div className="w-full space-y-3 mt-4">
+
+            {/* Clear Registration Section */}
+            <div className="w-full bg-[#FFF9E6] p-4 rounded-2xl border-2 border-[#F8D38D] flex flex-col gap-3 shadow-sm">
               <button
-                onClick={() => {
-                  setShowClearScreen(false);
-                  setCorrectCount(0);
-                  setMistakeCount(0);
-                  setPuzzleResults({});
-                  setCombo(0);
-                  setPuzzleIdx(0);
-                  setIsRandomMode(false);
-                  setTimerActive(false);
-                  setTimeLeft(300);
-                }}
+                onClick={() => window.open(clearUrl, "_blank", "noopener,noreferrer")}
+                className="w-full py-4 bg-[#4A7A4A] hover:bg-[#3d653d] text-white font-bold rounded-2xl shadow-[0_4px_0_#2f4f2f] active:shadow-none active:translate-y-1 transition-all flex items-center justify-center gap-2 text-xl"
+              >
+                <ExternalLink size={22} /> クリア登録
+              </button>
+
+              <div className="flex items-center justify-between pt-1">
+                <span className="text-xs text-[#634C32]/70 font-bold truncate max-w-[240px]" title={clearUrl}>
+                  {clearUrl}
+                </span>
+                <button
+                  onClick={() => {
+                    setTempClearUrl(clearUrl);
+                    setIsEditingClearUrl(!isEditingClearUrl);
+                  }}
+                  className="text-xs text-[#0288D1] hover:underline font-bold flex items-center gap-1 shrink-0"
+                >
+                  <Edit2 size={12} /> {isEditingClearUrl ? "閉じる" : "URL編集"}
+                </button>
+              </div>
+
+              {isEditingClearUrl && (
+                <div className="flex flex-col gap-2 pt-2 border-t border-[#F8D38D] text-left">
+                  <label className="text-xs font-bold text-[#634C32]">登録用URL (JSONに保存):</label>
+                  <input
+                    type="text"
+                    value={tempClearUrl}
+                    onChange={(e) => setTempClearUrl(e.target.value)}
+                    className="w-full p-2.5 text-xs font-mono border-2 border-[#D9A300] rounded-xl bg-white text-[#634C32] focus:outline-none focus:ring-2 focus:ring-[#FFADAD]"
+                    placeholder="https://..."
+                  />
+                  <div className="flex gap-2 pt-1">
+                    <button
+                      onClick={() => {
+                        handleSaveClearUrl(tempClearUrl);
+                        setIsEditingClearUrl(false);
+                      }}
+                      className="flex-1 py-2 bg-[#4A7A4A] hover:bg-[#3d653d] text-white text-xs font-bold rounded-xl shadow-sm transition-colors text-center"
+                    >
+                      保存 (JSONに書き込み)
+                    </button>
+                    <button
+                      onClick={() => {
+                        setTempClearUrl(DEFAULT_CLEAR_URL);
+                        handleSaveClearUrl(DEFAULT_CLEAR_URL);
+                        setIsEditingClearUrl(false);
+                      }}
+                      className="px-3 py-2 bg-[#EAE8E3] hover:bg-[#DEDCD7] text-[#634C32] text-xs font-bold rounded-xl transition-colors"
+                    >
+                      初期化
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div className="w-full space-y-3 pt-2">
+              <button
+                onClick={() => setPuzzleIdx(0)}
                 className="w-full py-4 bg-[#FFADAD] hover:bg-[#ff9999] text-white font-bold rounded-2xl shadow-[0_4px_0_#e68a8a] active:shadow-[0_0px_0_#e68a8a] active:translate-y-1 transition-all flex items-center justify-center gap-2"
               >
-                <RefreshCcw size={18} /> 最初からやり直す
+                <RefreshCcw size={18} /> もう一度遊ぶ
               </button>
               <button
                 onClick={() => {
-                  setShowClearScreen(false);
-                  setCorrectCount(0);
-                  setMistakeCount(0);
-                  setPuzzleResults({});
-                  setCombo(0);
                   setIsRandomMode(true);
                   setPuzzleIdx(Math.floor(Math.random() * puzzles.length));
-                  setTimerActive(false);
-                  setTimeLeft(300);
                 }}
                 className="w-full py-4 bg-[#F8D38D] hover:bg-[#ebc274] text-[#634C32] font-bold rounded-2xl shadow-[0_4px_0_#dca044] active:shadow-[0_0px_0_#dca044] active:translate-y-1 transition-all flex items-center justify-center gap-2"
               >
-                ランダムでやり直す
-              </button>
-              <button
-                onClick={() => setShowClearScreen(false)}
-                className="w-full py-4 bg-[#EAE8E3] hover:bg-[#DEDCD7] text-[#634C32] font-bold rounded-2xl shadow-[0_4px_0_#CCCCCC] active:shadow-[0_0px_0_#CCCCCC] active:translate-y-1 transition-all flex items-center justify-center gap-2"
-              >
-                閉じる
+                ランダムな問題で遊ぶ
               </button>
             </div>
           </motion.div>
@@ -1284,25 +1302,7 @@ export default function App() {
             {/* Status Card (Right) */}
             <div className="w-full max-w-[420px] lg:w-[340px] bg-[#FFFFFF] rounded-[32px] border-[6px] border-[#FFADAD] p-5 flex flex-col gap-4 shadow-sm h-fit">
               <div className="bg-[#FFADAD] text-white px-4 py-2 rounded-2xl text-sm self-stretch font-bold space-y-1">
-                <div className="flex justify-between items-center mb-1">
-                  <div>今のせいせき</div>
-                  <button
-                    onClick={() => {
-                      setCorrectCount(0);
-                      setMistakeCount(0);
-                      setPuzzleResults({});
-                      setCombo(0);
-                      setStarted(false);
-                      setIsRandomMode(false);
-                      setPuzzleIdx(0);
-                      setTimerActive(false);
-                      setTimeLeft(300);
-                    }}
-                    className="bg-white text-[#FF5A5A] px-2 py-1 rounded-lg text-xs hover:bg-[#FFEFEF] active:scale-95 transition-all shadow-sm"
-                  >
-                    リセット
-                  </button>
-                </div>
+                <div>今のせいせき</div>
                 <div className="flex justify-between items-center text-xs opacity-90">
                   <span>正解した問題数:</span>
                   <span>{correctCount}問</span>
@@ -1336,6 +1336,56 @@ export default function App() {
               </div>
 
               <div className="mt-4">
+                {isEditMode && (
+                  <div className="grid grid-cols-3 gap-2 mb-3">
+                    <button
+                      onClick={() => {
+                        const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(puzzles, null, 2));
+                        const downloadAnchorNode = document.createElement('a');
+                        downloadAnchorNode.setAttribute("href",     dataStr);
+                        downloadAnchorNode.setAttribute("download", "doubutsu-shogi-puzzles.json");
+                        document.body.appendChild(downloadAnchorNode); // required for firefox
+                        downloadAnchorNode.click();
+                        downloadAnchorNode.remove();
+                        alert("問題データをJSONファイルとしてダウンロードしました！\nこのファイルを使用して、別の環境で「ファイル読み込み」から復元できます。");
+                      }}
+                      className="text-xs py-2 font-bold rounded-lg border-2 bg-[#EAE8E3] border-[#CCCCCC] text-[#634C32] hover:bg-[#D9D9D9] transition-all text-center"
+                    >
+                      データ出力
+                    </button>
+                    <input
+                      type="file"
+                      accept=".json"
+                      ref={jsonFileInputRef}
+                      className="hidden"
+                      onChange={handleJsonUpload}
+                    />
+                    <button
+                      onClick={() => jsonFileInputRef.current?.click()}
+                      className="text-xs py-2 font-bold rounded-lg border-2 bg-[#E1F5FE] border-[#0288D1] text-[#01579B] hover:bg-[#B3E5FC] transition-all text-center"
+                    >
+                      FILE読込
+                    </button>
+                    <input
+                      type="file"
+                      accept="application/pdf"
+                      ref={fileInputRef}
+                      className="hidden"
+                      onChange={handleFileUpload}
+                    />
+                    <button
+                      onClick={() => fileInputRef.current?.click()}
+                      disabled={isImporting}
+                      className={`text-xs py-2 font-bold rounded-lg border-2 transition-all text-center ${
+                        isImporting 
+                          ? "bg-gray-200 border-gray-300 text-gray-500 cursor-not-allowed" 
+                          : "bg-[#FFF4D2] border-[#D9A300] text-[#806000] hover:bg-[#ffeaaa]"
+                      }`}
+                    >
+                      {isImporting ? "読込中..." : "PDF追加"}
+                    </button>
+                  </div>
+                )}
                 <div className="flex items-center justify-between mb-2">
                   <h3 className="font-bold text-[#634C32] flex items-center gap-2">
                     もんだい いちらん
@@ -1350,67 +1400,6 @@ export default function App() {
                       ランダム出題: {isRandomMode ? "ON" : "OFF"}
                     </button>
                   </h3>
-                  {isEditMode && (
-                    <div className="flex flex-wrap items-center justify-end gap-2">
-                    <button
-                      onClick={() => {
-                        const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(puzzles, null, 2));
-                        const downloadAnchorNode = document.createElement('a');
-                        downloadAnchorNode.setAttribute("href",     dataStr);
-                        downloadAnchorNode.setAttribute("download", "doubutsu-shogi-puzzles.json");
-                        document.body.appendChild(downloadAnchorNode); // required for firefox
-                        downloadAnchorNode.click();
-                        downloadAnchorNode.remove();
-                        alert("問題データをJSONファイルとしてダウンロードしました！\nこのファイルを使用して、別の環境で「ファイル読み込み」から復元できます。");
-                      }}
-                      className="text-xs px-3 py-1 font-bold rounded-lg border-2 bg-[#EAE8E3] border-[#CCCCCC] text-[#634C32] hover:bg-[#D9D9D9] transition-all"
-                    >
-                      データ出力
-                    </button>
-                    <input
-                      type="file"
-                      accept=".json"
-                      ref={jsonFileInputRef}
-                      className="hidden"
-                      onChange={handleJsonUpload}
-                    />
-                    <button
-                      onClick={() => jsonFileInputRef.current?.click()}
-                      className="text-xs px-3 py-1 font-bold rounded-lg border-2 bg-[#E1F5FE] border-[#0288D1] text-[#01579B] hover:bg-[#B3E5FC] transition-all"
-                    >
-                      ファイル読込
-                    </button>
-                    <input
-                      type="file"
-                      accept="application/pdf"
-                      ref={fileInputRef}
-                      className="hidden"
-                      onChange={handleFileUpload}
-                     />
-                    <button
-                      onClick={() => fileInputRef.current?.click()}
-                      disabled={isImporting}
-                      className={`text-xs px-3 py-1 font-bold rounded-lg border-2 transition-all ${isImporting ? "bg-gray-200 border-gray-300 text-gray-500 cursor-not-allowed" : "bg-[#FFF4D2] border-[#D9A300] text-[#806000] hover:bg-[#ffeaaa]"}`}
-                    >
-                      {isImporting ? "読込中..." : "PDFから追加"}
-                    </button>
-                    <button
-                      onClick={async () => {
-                        const jsonStr = JSON.stringify(puzzles, null, 2);
-                        try {
-                          await navigator.clipboard.writeText(jsonStr);
-                          alert("クリップボードに問題データをコピーしました！\n\n【GitHubへ同期する手順】\n1. 左側のファイルツリーから「src/puzzles.json」を開く\n2. 中身をすべて選択して、今コピーしたデータを貼り付ける（上書き）\n3. メニューから「Sync to GitHub」を実行する\n\n※コンテナ内で保存したファイルはGitHub同期の対象にならないため、この手動手順が必要です。");
-                        } catch(e) {
-                          alert("コピーに失敗しました。データ出力ボタンからダウンロードしてください。");
-                        }
-                      }}
-                      className="text-xs px-3 py-1 font-bold flex items-center gap-1 rounded-lg bg-[#EAE8E3] border-2 border-[#DEDCD7] hover:bg-[#DEDCD7] text-[#634C32] transition-colors"
-                    >
-                      <RefreshCcw size={14} />
-                      JSONをコピーして保存（GitHub同期用）
-                    </button>
-                  </div>
-                  )}
                 </div>
                 <div className="grid grid-cols-5 gap-2">
                   {puzzles.slice(puzzlePage * PAGE_SIZE, (puzzlePage + 1) * PAGE_SIZE).map((_, i) => {
@@ -1422,22 +1411,19 @@ export default function App() {
                           setPuzzleIdx(idx);
                           setIsEditMode(false);
                         }}
-                        className={`aspect-square rounded-xl flex flex-col items-center justify-center font-bold text-sm sm:text-base border-2 cursor-pointer hover:opacity-80 transition-opacity
+                        className={`aspect-square rounded-xl flex items-center justify-center font-bold text-sm sm:text-base border-2 cursor-pointer hover:opacity-80 transition-opacity
                         ${
                           puzzleResults[idx]?.solved
                             ? idx === puzzleIdx
-                              ? "bg-[#A3E6A3] border-4 border-[#4A7A4A] text-[#2A5A2A]"
+                              ? "bg-[#C4E4C4] border-4 border-[#4A7A4A] text-[#4A7A4A]"
                               : "bg-[#C4E4C4] border-[#8DBF8D] text-[#4A7A4A]"
                             : idx === puzzleIdx
-                              ? "bg-[#FF5A5A] border-4 border-[#D04040] text-white"
+                              ? "bg-[#FFADAD] border-[#FFADAD] text-white"
                               : "bg-[#FFEFEF] border-[#FFADAD] text-[#FF7A7A]"
                         }
                       `}
                       >
-                        <div>{idx + 1}</div>
-                        <div className="text-[10px] font-normal leading-none mt-1 opacity-90">
-                          ミス: {puzzleResults[idx]?.mistakes || 0}
-                        </div>
+                        {idx + 1}
                       </div>
                     );
                   })}
@@ -1618,6 +1604,27 @@ export default function App() {
                       盤面を押すと配置/削除できます。
                       <br />
                       持ち駒を押すと削除できます。
+                    </div>
+
+                    <div className="mt-3 pt-3 border-t border-[#F8D38D] text-left">
+                      <label className="text-xs font-bold text-[#634C32] flex items-center gap-1 mb-1">
+                        <ExternalLink size={14} /> クリア登録リンクURLの設定 (config.json)
+                      </label>
+                      <div className="flex gap-2">
+                        <input
+                          type="text"
+                          value={tempClearUrl}
+                          onChange={(e) => setTempClearUrl(e.target.value)}
+                          className="flex-1 p-2 text-xs font-mono border-2 border-[#D9A300] rounded-lg bg-white text-[#634C32] focus:outline-none focus:ring-1 focus:ring-[#FFADAD]"
+                          placeholder="https://..."
+                        />
+                        <button
+                          onClick={() => handleSaveClearUrl(tempClearUrl)}
+                          className="px-3 py-2 bg-[#4A7A4A] hover:bg-[#3d653d] text-white text-xs font-bold rounded-lg transition-colors shrink-0"
+                        >
+                          保存
+                        </button>
+                      </div>
                     </div>
                   </div>
                 )}

@@ -1,6 +1,8 @@
 {
   "name": "１手詰入門②",
-  "description": "",
+  "description": "1手詰将棋入門問題集アプリ。全問クリアでクリア登録ボタンから進捗登録が可能。",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

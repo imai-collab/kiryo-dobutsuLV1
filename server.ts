@@ -35,6 +35,40 @@ async function startServer() {
     }
   });
 
+  // API Route to save config
+  app.post("/api/save-config", async (req, res) => {
+    try {
+      const { clearUrl } = req.body;
+      const jsonPath = path.join(process.cwd(), "src", "config.json");
+      let currentConfig: Record<string, any> = {};
+      try {
+        const existing = await fs.readFile(jsonPath, "utf-8");
+        currentConfig = JSON.parse(existing);
+      } catch (e) {
+        // ignore if file doesn't exist yet
+      }
+      const updatedConfig = { ...currentConfig, clearUrl };
+      await fs.writeFile(jsonPath, JSON.stringify(updatedConfig, null, 2), "utf-8");
+      res.json({ success: true, config: updatedConfig });
+    } catch (error) {
+      console.error("Failed to save config:", error);
+      res.status(500).json({ error: "Failed to save config" });
+    }
+  });
+
+  // API Route to load config
+  app.get("/api/config", async (req, res) => {
+    try {
+      const jsonPath = path.join(process.cwd(), "src", "config.json");
+      const data = await fs.readFile(jsonPath, "utf-8");
+      res.setHeader("Content-Type", "application/json");
+      res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
+      res.send(data);
+    } catch (error) {
+      res.json({ clearUrl: "https://ais-pre-e33pm4ybmbloliwg56zgz7-87151204104.asia-northeast1.run.app/complete?book=01" });
+    }
+  });
+
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
       server: { middlewareMode: true },
